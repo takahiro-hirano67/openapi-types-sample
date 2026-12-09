@@ -14,7 +14,14 @@ FastAPI と Next.js をつなぐ仕組みを学ぶためのサンプルです。
 
 Python 3.10 以上と uv、Node.js 20.9 以上が必要です。
 
-### 1. バックエンド
+### 1. リポジトリの取得
+
+```sh
+git clone https://github.com/takahiro-hirano67/openapi-types-sample.git
+cd openapi-types-sample
+```
+
+### 2. バックエンド
 
 ```sh
 cd backend
@@ -22,7 +29,7 @@ uv sync
 uv run uvicorn main:app --port 8000
 ```
 
-### 2. 型の生成
+### 3. 型の生成
 
 バックエンドを起動したまま、別のターミナルで実行します。
 
@@ -34,7 +41,7 @@ npm run gen:types
 
 リポジトリの `src/types/api.d.ts` は生成済みの型定義で、バックエンドの API を変更した場合は、バックエンドの起動中に `npm run gen:types` で再生成します。
 
-### 3. フロントエンド
+### 4. フロントエンド
 
 ```sh
 npm run dev
