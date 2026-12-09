@@ -1,7 +1,16 @@
+import type { Metadata } from "next";
 import "./globals.css";
 
-// すべてのページに共通する外枠
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export const metadata: Metadata = {
+  title: "書籍一覧",
+  description: "FastAPI の API を型付きで呼ぶサンプル",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html lang="ja">
       <body>{children}</body>
